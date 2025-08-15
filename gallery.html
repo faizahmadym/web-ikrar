@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galeri Foto - Dusun Karanganyar</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+
+  <!-- baguetteBox CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/baguettebox.js/1.11.1/baguetteBox.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body class="font-sans bg-gray-50">
+    <!-- ======================================================= -->
+    <!-- == HEADER LENGKAP UNTUK FUNGSI RESPONSIVE == -->
+    <!-- ======================================================= -->
+    <header class="bg-red-800 text-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <img src="assets/image/logo2.png" alt="Logo Dusun" class="h-12 w-auto">
+                    <h1 class="text-xl font-bold">DUSUN KARANGANYAR</h1>
+                </a>
+            </div>
+
+        </div>
+        
+
+    </header>
+
+    <main id="galeri" class="py-8 md:py-12 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-gray-800">Galeri Lengkap Dusun Karanganyar</h2>
+            <p class="text-center text-gray-600 mb-10 max-w-2xl mx-auto">
+                Klik pada gambar untuk melihat dalam ukuran penuh. Anda dapat menggunakan panah untuk navigasi antar gambar.
+            </p>
+            
+            <!-- Grid galeri ini sudah responsif -->
+            <div class="gallery-container grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
+                
+                <a href="assets/image/17an.jpg" class="group relative block overflow-hidden rounded-lg shadow-lg" data-caption="Lomba 17 Agustus">
+                    <img src="assets/image/17an.jpg" alt="Galeri 17an" class="w-full h-56 object-cover transform group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-end p-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <h3 class="text-white font-semibold">Lomba 17 Agustus</h3>
+                    </div>
+                </a>
+                
+                <a href="assets/image/gedrok.jpg" class="group relative block overflow-hidden rounded-lg shadow-lg" data-caption="Kesenian Gedruk">
+                    <img src="assets/image/gedrok.jpg" alt="Galeri Gedrok" class="w-full h-56 object-cover transform group-hover:scale-110 transition duration-500">
+                     <div class="absolute inset-0 bg-black bg-opacity-40 flex items-end p-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <h3 class="text-white font-semibold">Kesenian Gedruk</h3>
+                    </div>
+                </a>
+                
+                <a href="assets/image/sinoman.jpg" class="group relative block overflow-hidden rounded-lg shadow-lg" data-caption="Tradisi Sinoman">
+                    <img src="assets/image/sinoman.jpg" alt="Galeri Sinoman" class="w-full h-56 object-cover transform group-hover:scale-110 transition duration-500">
+                     <div class="absolute inset-0 bg-black bg-opacity-40 flex items-end p-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <h3 class="text-white font-semibold">Tradisi Sinoman</h3>
+                    </div>
+                </a>
+                
+                <a href="assets/image/ikrar.jpg" class="group relative block overflow-hidden rounded-lg shadow-lg" data-caption="Kegiatan IKRAR">
+                    <img src="assets/image/ikrar.jpg" alt="Galeri Ikrar" class="w-full h-56 object-cover transform group-hover:scale-110 transition duration-500">
+                     <div class="absolute inset-0 bg-black bg-opacity-40 flex items-end p-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <h3 class="text-white font-semibold">Lomba Tangkap Lele</h3>
+                    </div>
+                </a>
+                
+                <a href="assets/image/idulfitri.jpg" class="group relative block overflow-hidden rounded-lg shadow-lg" data-caption="Sholat Idul Fitri">
+                    <img src="assets/image/idulfitri.jpg" alt="Galeri Idul Fitri" class="w-full h-56 object-cover transform group-hover:scale-110 transition duration-500">
+                     <div class="absolute inset-0 bg-black bg-opacity-40 flex items-end p-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <h3 class="text-white font-semibold">Idul Fitri</h3>
+                    </div>
+                </a>
+                
+                <a href="assets/image/17an2.jpg" class="group relative block overflow-hidden rounded-lg shadow-lg" data-caption="Lomba Balap Karung">
+                    <img src="assets/image/17an2.jpg" alt="Galeri 17an 2" class="w-full h-56 object-cover transform group-hover:scale-110 transition duration-500">
+                     <div class="absolute inset-0 bg-black bg-opacity-40 flex items-end p-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <h3 class="text-white font-semibold">Jalan Santai</h3>
+                    </div>
+                </a>
+                
+                <a href="assets/image/iduladha.jpg" class="group relative block overflow-hidden rounded-lg shadow-lg" data-caption="Penyembelihan Qurban">
+                    <img src="assets/image/iduladha.jpg" alt="Galeri Idul Adha" class="w-full h-56 object-cover transform group-hover:scale-110 transition duration-500">
+                     <div class="absolute inset-0 bg-black bg-opacity-40 flex items-end p-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <h3 class="text-white font-semibold"> Malam Idul Adha</h3>
+                    </div>
+                </a>
+                
+                <a href="assets/image/17an3.jpg" class="group relative block overflow-hidden rounded-lg shadow-lg" data-caption="Lomba Tarik Tambang">
+                    <img src="assets/image/17an3.jpg" alt="Galeri 17an 3" class="w-full h-56 object-cover transform group-hover:scale-110 transition duration-500">
+                     <div class="absolute inset-0 bg-black bg-opacity-40 flex items-end p-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <h3 class="text-white font-semibold">Foto Panitia 17 Agustus</h3>
+                    </div>
+                </a>
+            </div>
+
+            <div class="mt-12 text-center">
+                <a href="index.html" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-medium transition inline-flex items-center">
+                    <i class="fas fa-arrow-left mr-2"></i> Kembali ke Beranda
+                </a>
+            </div>
+        </div>
+    </main>
+    
+    <!-- ======================================================= -->
+    <!-- == FOOTER LENGKAP UNTUK KONSISTENSI TAMPILAN == -->
+    <!-- ======================================================= -->
+    <footer class="bg-gray-900 text-white pt-12 pb-6">
+        <div class="container mx-auto px-6">
+
+            <div class="border-t border-gray-700 mt-10 pt-6 text-center text-sm text-gray-500">
+                <p>© 2025 Dusun Karanganyar. All rights reserved.</p>
+                <p class="mt-1">Dikembangkan oleh <span class="text-white font-medium">Faiz Ahmad Yasir Maula</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script untuk mobile menu (PENTING!) -->
+    <script src="assets/js/script.js"></script>
+
+    <!-- Script baguetteBox -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/baguettebox.js/1.11.1/baguetteBox.min.js" async></script>
+    <script>
+        window.addEventListener('load', function() {
+            baguetteBox.run('.gallery-container');
+        });
+    </script>
+</body>
+</html>
