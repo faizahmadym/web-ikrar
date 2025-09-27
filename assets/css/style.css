@@ -1,0 +1,50 @@
+/* Custom CSS */
+.hero-section {
+  background-image: linear-gradient(
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.5)
+    ),
+    url('../image/ikrar.jpg'); /*<-- PENTING: Path diubah karena file CSS ada di dalam folder 'css' */
+  background-size: cover;
+  background-position: center;
+  height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.card-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.active-tab {
+  border-bottom: 3px solid #ffffff; /* Ubah ke putih agar kontras di header */
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Penyesuaian untuk active-tab di mobile menu */
+#mobile-menu .active-tab {
+    border-bottom: 3px solid #ffffff; /* Sesuaikan warna jika perlu */
+    background-color: #801515; /* Warna hover/active di mobile */
+}
+
+.map-container {
+  height: 500px;
+  width: 100%;
+}
+
+.news-card:hover .news-title {
+  color: #3b82f6;
+}
+
+.gallery-item {
+  transition: all 0.3s ease;
+}
+
+.gallery-item:hover {
+  transform: scale(1.03);
+}
